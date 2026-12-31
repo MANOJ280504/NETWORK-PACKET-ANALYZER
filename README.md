@@ -309,4 +309,16 @@ Developed as an MCA final-year academic project.
 This project is intended for educational purposes. Packet capturing should only be performed on networks and devices for which you have permission.
 
 
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Protocol Distribution
+![Protocol Distribution](screenshots/protocol_distribution.png)
+
+### Traffic Analysis
+![Traffic Analysis](screenshots/traffic_analysis.png)
+
+
 
