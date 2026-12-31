@@ -1,8 +1,8 @@
-\# Network Packet Analyzer Using Python
+ Network Packet Analyzer Using Python
 
 
 
-\## About the Project
+ About the Project
 
 
 
@@ -18,7 +18,7 @@ The application captures IP packets, identifies their protocols, displays import
 
 
 
-\## Features
+ Features
 
 
 
@@ -44,7 +44,7 @@ The application captures IP packets, identifies their protocols, displays import
 
 
 
-\## Technologies Used
+ Technologies Used
 
 
 
@@ -66,7 +66,7 @@ The application captures IP packets, identifies their protocols, displays import
 
 
 
-\## Project Structure
+ Project Structure
 
 
 
@@ -100,11 +100,11 @@ Network-Packet-Analyzer/
 
 
 
-\## Installation and Setup
+ Installation and Setup
 
 
 
-\### 1. Install Python
+ 1. Install Python
 
 
 
@@ -116,7 +116,7 @@ https://www.python.org/downloads/
 
 
 
-\### 2. Install Npcap
+2. Install Npcap
 
 
 
@@ -132,7 +132,7 @@ https://npcap.com/
 
 
 
-\### 3. Clone the repository
+ 3. Clone the repository
 
 
 
@@ -144,7 +144,7 @@ git clone https://github.com/YOUR-USERNAME/Network-Packet-Analyzer.git
 
 
 
-\### 4. Open the project folder
+ 4. Open the project folder
 
 
 
@@ -156,7 +156,7 @@ cd Network-Packet-Analyzer
 
 
 
-\### 5. Install the required packages
+ 5. Install the required packages
 
 
 
@@ -168,7 +168,7 @@ pip install -r requirements.txt
 
 
 
-\### 6. Run the packet analyzer
+ 6. Run the packet analyzer
 
 
 
@@ -188,7 +188,7 @@ The application captures up to 50 packets and stores their information in the SQ
 
 
 
-\## Running Other Modules
+ Running Other Modules
 
 
 
@@ -252,7 +252,7 @@ python traffic\_analysis.py
 
 
 
-\## How It Works
+ How It Works
 
 
 
@@ -264,7 +264,7 @@ The processed information is then stored in an SQLite database. Other modules ac
 
 
 
-\## Project Limitations
+ Project Limitations
 
 
 
@@ -278,7 +278,7 @@ The processed information is then stored in an SQLite database. Other modules ac
 
 
 
-\## Future Enhancements
+ Future Enhancements
 
 
 
@@ -294,30 +294,30 @@ The processed information is then stored in an SQLite database. Other modules ac
 
 
 
-\## Author
+ Author
 
 
 
-Developed as an MCA final-year academic project.
+Developed as an intern .
 
 
 
-\## Disclaimer
+ Disclaimer
 
 
 
 This project is intended for educational purposes. Packet capturing should only be performed on networks and devices for which you have permission.
 
 
-## Project Screenshots
+ Project Screenshots
 
-### Dashboard
+ Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### Protocol Distribution
+ Protocol Distribution
 ![Protocol Distribution](screenshots/protocol_distribution.png)
 
-### Traffic Analysis
+ Traffic Analysis
 ![Traffic Analysis](screenshots/traffic_analysis.png)
 
 
